@@ -41,3 +41,4 @@ ml_algorithm/
 | Supervised → Regression | [Polynomial_Regression.ipynb](1_supervised/regression/Polynomial_Regression.ipynb) | CarDekho used cars (km/l) | ✅ |
 | Supervised → Regression | [Ridge_Lasso_Regression.ipynb](1_supervised/regression/Ridge_Lasso_Regression.ipynb) | Tecator meat spectra (fat %) | ✅ |
 | Supervised → Classification | [Logistic_Regression.ipynb](1_supervised/classification/Logistic_Regression.ipynb) | Pima Indians Diabetes | ✅ |
+| Supervised → Classification | [Decision_Tree.ipynb](1_supervised/classification/Decision_Tree.ipynb) | Adult Census Income (above 50K?) | ✅ |
